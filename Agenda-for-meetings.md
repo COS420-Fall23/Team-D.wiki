@@ -6,6 +6,7 @@ This page will be regularly updated to up coming meetings.
 
 
 To start we shall finalize the software used to meet
+<br></br>
 See how the team is doing
 come up with ideas of coding language we want to use - designer leads with developers
 Last complication for Saturday meeting

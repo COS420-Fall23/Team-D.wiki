@@ -13,6 +13,6 @@ To start we shall finalize the software used to meet.
 #Agenda for 9/28/23
 
 
-We will be going over Deliverable 0 assignment
-going over when we should meet with our NMD teammates
+We will be going over Deliverable 0 assignment,
+going over when we should meet with our NMD teammates,
 if time see how the team is doing

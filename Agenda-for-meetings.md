@@ -23,6 +23,8 @@ Going to mainly focus on Deliverable zero.
 
 Getting to know the NMD students.
 
+filling out the project description template.
+
 review each persons 10 user stories to finalize 15-20 to submit for the assignment.
 
 if time I would like to see where everyone is at. 

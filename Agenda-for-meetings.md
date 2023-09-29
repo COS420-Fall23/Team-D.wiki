@@ -16,3 +16,16 @@ To start we shall finalize the software used to meet.
 We will be going over Deliverable 0 assignment,
 going over when we should meet with our NMD teammates,
 if time see how the team is doing, also meeting with DR.Greg assigned at 12:15pm Friday
+
+#Agenda for 9/30/23
+
+Going to mainly focus on Deliverable zero.
+
+Getting to know the NMD students.
+
+review each persons 10 user stories to finalize 15-20 to submit for the assignment.
+
+if time I would like to see where everyone is at. 
+
+
+

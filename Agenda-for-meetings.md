@@ -30,4 +30,11 @@ review each persons 10 user stories to finalize 15-20 to submit for the assignme
 if time I would like to see where everyone is at. 
 
 
+#10/3/23
+Shall be going over the feedback that we were given to ensure it is fully updated and on par with requirements.
+
+Also see how the team is doing.
+
+
+
 

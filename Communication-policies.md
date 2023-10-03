@@ -1,22 +1,20 @@
-We will use this page for communication guidelines. Some of these policies will have a little lee-way in case of complications. 
+We will use this page for communication guidelines.
 
 #First policy 
-@everyone should be for moments that anyone can answer and slight emergency. 
-@pearsons name should be for specific questions that are for that individual.
+@everyone should be for moments that need everyone's attention. if it's a question that anyone can answer, no ping is needed and anyone is able to jump in.
+@persons name should be for specific questions that are for that individual.
 This will help decrease phones blowing up with notifications.
-Also if it is a long question for everyone I suggest using a thread for the question.
+For longer topics of discussion related to work, use a thread for the discussion.
 
 #Second policy
 Who answers what?
-I would say if you are a knowledge expert you are to answer first. 
-Base questions will be answered by the PM, if the pm does not know the answer he is to research it or pass it to another who may know more. 
+I would say if you are a knowledge expert you are to answer first.
+Base questions will be answered by the PM, if the PM does not know the answer he is to research it or pass it to another who may know more. 
 communication is key to success.
 
 #Third policy
-Timely replies
-Will hold to the traditional 24hr response from when a question is posted
-in case of life matters though it will be a ASAP response
+We will strive for timely communication, but understand there are other things going on in everyone's life. We hold a strict 24 hour response time maximum to ensure communication remains stable.
 
-Any questions or concerns over the policies please ask the pm or openly start a conversation with the entire team.
+Any questions or concerns over the policies please ask the PM or openly start a conversation with the entire team.
 
 Thank you

@@ -14,4 +14,8 @@ communication is key to success.
 - We will strive for timely communication, but understand there are other things going on in everyone's life.
 - We hold a strict 24 hour response time maximum to ensure communication remains stable.
 
+## Fourth policy
+-All documents will be checked over to ensure feedback was addressed and all information matches the criteria
+-Code will not be able to be merged unless it passes the test and is reviewed by two peers
+
 Any questions or concerns over the policies please ask the PM or openly start a conversation with the entire team.
